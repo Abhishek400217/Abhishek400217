@@ -83,26 +83,12 @@ Technologies used across my full-stack web applications, .NET projects, database
 </p>
 
 ---
-
-# 🚀 Featured Projects
-
-## 💰 TeenSpend Pro
-Full Stack expense management application built with React, Spring Boot, JWT Authentication and MySQL.
-
-## 🎓 Digital School Bag
-Student management platform with dashboards, assignments and attendance.
-
-## 📊 Target Report (.NET)
-ASP.NET Web Forms application for sales target tracking and reporting.
-
----
-
----
-### 🔗 Repositories
+### 🔗 Featured Project Repositories
 
 - ⭐ TeenSpend Pro → https://github.com/Abhishek400217/TeenSpend-Pro
 - ⭐ Vision Guard → https://github.com/Abhishek400217/VisionGuard
-- ⭐ Target Report → Private Repository
+- ⭐ Target Report → Private Repository , ASP.NET Web Forms application for sales target tracking and reporting.
+
 ---
 ## 📚 Currently Learning
 

@@ -90,16 +90,19 @@ Technologies used across my full-stack web applications, .NET projects, database
 
 - ⭐ TeenSpend Pro → https://github.com/Abhishek400217/TeenSpend-Pro
 - ⭐ Vision Guard → https://github.com/Abhishek400217/VisionGuard
-- ⭐ Target Report → Private Repository , ASP.NET Web Forms application for sales target tracking and reporting.
+- ⭐ Target Report →  ASP.NET Web Forms application for sales target tracking and reporting.
 
 ---
 ## 📚 Currently Learning
 
-- System Design
-- Microservices
-- Docker
-- DSA (LeetCode)
-- ASP.NET Web APIs
+- Data Structures and Algorithms
+- Database Management Systems (DBMS)
+- Operating Systems
+- Computer Networks
+- Computer Organization and Architecture
+- Discrete Mathematics
+- Engineering Mathematics
+- GATE CSE Core Subjects
   
 # 📈 GitHub Statistics
 

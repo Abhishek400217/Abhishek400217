@@ -5,7 +5,7 @@
 
 ### Full Stack Java Developer | .NET Developer | Software Developer
    
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+Developer;Building+Production-Ready+Applications;Always+Learning+New+Technologies" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+Developer;.NET+Developer;Preparing+for+GATE+2028" alt="Typing SVG"/>
 
 </div>
 
@@ -15,10 +15,13 @@
 
 - 🎓 B.Tech Information Technology Graduate (2026)
 - 🏫 KDK College of Engineering, Nagpur
-- 💻 Java Full Stack Developer | ASP.NET Developer
-- 🚀 Passionate about building production-ready applications
-- 🌱 Currently learning ASP.NET MVC, ASP.NET Web APIs, System Design and DSA
-- 📚 Exploring clean architecture and backend development
+- 💼 Junior .NET Developer at ALLY SOLUTIONS
+- 💻 Experience in Java Full Stack and .NET Development
+- 🚀 Interested in building practical and scalable software applications
+- 📚 Currently focused on GATE 2028 preparation
+- 🎯 Strengthening Computer Science fundamentals and problem-solving skills
+
+---
 ---
 
 # ⚙️ Tech Stack

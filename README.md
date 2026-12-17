@@ -138,14 +138,16 @@ Technologies used across my full-stack web applications, .NET projects, database
 
 ---
 
-# 🎯 2026 Goals
+# 🎯 2027 Focus
 
-- Crack an SDE / Java Full Stack Developer role.
-- Solve 300+ DSA problems
-- Master Spring Boot & Microservices
-- Build 5+ Enterprise Ready Applications
-- Strengthen System Design and Data Structure knowledge
-- Maintain an active GitHub profile
+- Prepare consistently for GATE 2028.
+- Strengthen core Computer Science fundamentals.
+- Master important GATE CSE subjects.
+- Improve problem-solving and analytical skills.
+- Practice previous year GATE questions and mock tests.
+- Maintain consistency and discipline throughout preparation.
+
+---
 
 ---
 

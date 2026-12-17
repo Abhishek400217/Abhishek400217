@@ -157,17 +157,8 @@ Technologies used across my full-stack web applications, .NET projects, database
 - 📧 Email: Abhishekkarande17@gmail.com
 
 ---
-## 💼 Looking For
 
-✔ Java Full Stack Developer Roles
-
-✔ Software Developer Roles
-
-✔ Backend Development Opportunities
-
-✔ Full-Time Opportunities
-> *"Code every day. Learn continuously. Build projects that solve real problems."*
-
+> *"Discipline today, better opportunities tomorrow."*
 <div align="center">
 
 ### ⭐ Thanks for visiting my profile!

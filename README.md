@@ -4,7 +4,7 @@
 <div align="center"> 
 
 ### Full Stack Java Developer | .NET Developer | Software Developer
-   
+    
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+Developer;.NET+Developer;Preparing+for+GATE+2028" alt="Typing SVG"/>
 
 </div>
